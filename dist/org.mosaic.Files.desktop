@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Arquivos
+Name[en]=Files
+Comment=Pastas e arquivos do telefone e do cartão SD
+Exec=mosaic-files %U
+Icon=/usr/share/mosaic/qml/Mosaic/Controls/icons/folder.svg
+Categories=System;FileManager;
+MimeType=inode/directory;

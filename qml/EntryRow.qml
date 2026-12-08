@@ -58,6 +58,8 @@ Tilt {
                 anchors.centerIn: parent
                 name: row.entry.icon || "document"
                 size: 26
+                // Branco sobre a pasta na cor de destaque; no arquivo, a cor do tema.
+                color: row.entry.is_folder ? "#ffffff" : Theme.foreground
             }
         }
 

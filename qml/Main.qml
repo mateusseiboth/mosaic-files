@@ -93,6 +93,8 @@ Window {
                 () => save("select"),
                 () => { stack.currentItem.clearSelection(); stack.currentItem.openProperties(phone + "/Documentos/Trabalho") },
                 () => save("properties"),
+                () => { stack.pop(); stack.currentItem.askNewFolder() },
+                () => save("new-folder"),
             ]
             if (step < steps.length) steps[step]()
             else Qt.quit()
